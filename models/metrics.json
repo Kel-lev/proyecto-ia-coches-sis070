@@ -1,0 +1,20 @@
+[
+  {
+    "model": "Linea Base - Regresion Lineal",
+    "r2": -3.7131811298796024e+22,
+    "mae": 114083829964092.31,
+    "rmse": 1079449081137721.0
+  },
+  {
+    "model": "Modelo Principal - Random Forest",
+    "r2": 0.5900790144105168,
+    "mae": 2595.785353701451,
+    "rmse": 3586.56882939099
+  },
+  {
+    "model": "Alternativa - Gradient Boosting",
+    "r2": 0.4117917869852189,
+    "mae": 3267.159732277868,
+    "rmse": 4296.30035847883
+  }
+]
