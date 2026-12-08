@@ -1,7 +1,7 @@
 # SISTEMA INTELIGENTE PARA LA PREDICCIÓN DEL PRECIO DE COCHES DE SEGUNDA MANO EN ESPAÑA
 
 
-## 1. INFORMACIÓN ACADÉMICA Y AUTORES
+## 1. INFORMACIÓN ACADÉMICA 
 
 - **Título del proyecto:** Sistema Inteligente basado en Random Forest para la Predicción del Precio de Coches de Segunda Mano en España.
 - **Asignatura:** Inteligencia Artificial (Código: SIS070 – Ciclo X – Semestre 2026-II).
@@ -162,7 +162,10 @@ proyecto-ia-coches-sis070/
 ├── reports/
 │   ├── figures/
 │   │   ├── 01_hist_price.png
+│   │   ├── 02_box_fuel.png
+│   │   ├── 03_scatter_km.png
 │   │   ├── 04_corr.png
+│   │   ├── 05_top_brands.png
 │   │   ├── 06_feature_importance.png
 │   │   └── 07_residuals.png
 │   │
