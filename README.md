@@ -178,11 +178,11 @@ proyecto-ia-coches-sis070/
 │   └── app.py
 │
 ├── notebooks/
-│   ├── EDA.ipynb
-│   └── Modelado.ipynb
+│   ├── 01_eda.ipynb
+│   └── 02_modelling.ipynb
 │
 ├── docs/
-│   └── fichas_analisis_papers/
+│   └── fichas_papers/
 │
 ├── requirements.txt
 ├── .gitignore
